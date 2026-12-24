@@ -181,6 +181,10 @@ These changes would help make the application easier to use, maintain and extend
 ## Copyright & License
 Copyright (c) 2026 [CosmiX8]. All Rights Reserved.
 
-This repository is made public exclusively for viewing and evaluation purposes as part of the GitHub Game Off 2026 game jam.
+This repository is made public exclusively for viewing, educational and evaluation purposes as part of a personal software development portfolio.
 
-No permission is granted to copy, modify, distribute, sublicense, or use the source code, game assets, audio, or any part of this project for commercial or non-commercial purposes without explicit written permission from the copyright holder.
+No permission is granted to copy, modify, distribute, sublicense, reproduce, or use the source code or any part of this project for commercial or non-commercial purposes without explicit written permission from the copyright holder.
+
+The project, including its Python source code, graphical user interface and associated materials, remains the intellectual property of the copyright holder.
+
+This project is provided for demonstration and educational purposes only.
