@@ -177,3 +177,10 @@ Useful areas to test include:
 - **Clearer feedback** — improve status messages and empty-state guidance for users who are new to the application.
 
 These changes would help make the application easier to use, maintain and extend while building on the object-oriented design and file-handling skills developed in the project.
+
+Copyright & License
+Copyright (c) 2026 [CosmiX8]. All Rights Reserved.
+
+This repository is made public exclusively for viewing and evaluation purposes as part of the GitHub Game Off 2026 game jam.
+
+No permission is granted to copy, modify, distribute, sublicense, or use the source code, game assets, audio, or any part of this project for commercial or non-commercial purposes without explicit written permission from the copyright holder.
