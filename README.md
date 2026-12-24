@@ -178,7 +178,7 @@ Useful areas to test include:
 
 These changes would help make the application easier to use, maintain and extend while building on the object-oriented design and file-handling skills developed in the project.
 
-Copyright & License
+## Copyright & License
 Copyright (c) 2026 [CosmiX8]. All Rights Reserved.
 
 This repository is made public exclusively for viewing and evaluation purposes as part of the GitHub Game Off 2026 game jam.
